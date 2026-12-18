@@ -45,7 +45,8 @@ jobs:
           else
             TAG="v1.0.${GITHUB_RUN_NUMBER}"
           fi
-          CODE="$(date -u +%Y%m%d%H)"
+          # versionCode 必须 < 2100000000 且单调递增；两位数年份 + 月日时共 10 位，安全
+          CODE="$(date -u +%y%m%d%H)"
           NAME="${TAG#v}"
           echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
           echo "code=${CODE}" >> "$GITHUB_OUTPUT"
