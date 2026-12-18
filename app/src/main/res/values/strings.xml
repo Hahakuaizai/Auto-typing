@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">自动打字</string>
+    <string name="accessibility_service_label">自动打字助手</string>
+    <string name="accessibility_service_description">用于在目标应用输入框中按设定节奏自动输入文本，并提供无障碍悬浮控制条。仅在您主动点击开始后执行输入，不上传任何数据。</string>
+</resources>
